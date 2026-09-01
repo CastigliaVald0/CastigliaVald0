@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💫 About Me:
+#  About Me:
 
 ## Hey! I'm Valdo 👋  
 I'm a passionate **backend developer** who loves crafting secure, efficient, and scalable systems.  
