@@ -1,72 +1,58 @@
-<div align="center">
+<picture><source media="(max-width: 600px)" srcset="assets/banner-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Valdo Castiglia. Desarrollo, Linux y seguridad defensiva." width="100%"></picture>
 
-#  About Me:
+<p>
+<a href="https://www.linkedin.com/in/valdo-castiglia-5423a4311"><img src="assets/linkedin.svg" alt="LinkedIn" height="44"></a>
+<a href="mailto:valdocastiglia70@gmail.com"><img src="assets/correo.svg" alt="Correo" height="44"></a>
+</p>
 
-## Hey! I'm Valdo 👋  
-I'm a passionate **backend developer** who loves crafting secure, efficient, and scalable systems.  
-Currently exploring the world of **cybersecurity** and expanding my backend toolkit.  
-🎓 I'm a **Computer Science student (Licenciatura en Informática)** at **Universidad de la Empresa (UDE)**.  
+[valdocastiglia70@gmail.com](mailto:valdocastiglia70@gmail.com)
 
-<div align="left">
+Soy **Valdo Castiglia** y estudio la **Licenciatura en Informática** en la Universidad de la Empresa (UDE), en Uruguay. Tengo base en programación, bases de datos y servidores Linux, y desarrollo con IA generativa (Claude): planifico, reviso el código y versiono con Git.
 
-🔭 Focused on backend development and system architecture  
-🌱 Learning Python and diving deeper into cybersecurity fundamentals  
-💻 Love working on practical, data-driven projects  
-🎯 Always open to new ideas and challenges to build something useful  
-📍 From Uruguay  
+Me interesa la **seguridad defensiva (SOC)** y tengo la certificación Google Cybersecurity.
 
-</div>
+## Proyectos
 
----
+### <a href="https://billions-tracker.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/billions-tracker-dark.svg"><img src="assets/billions-tracker-light.svg" alt="Billions Tracker" width="100%"></picture></a>
 
-# 💻 Tech Stack:
+Control de gastos personales en pesos y dólares, pensado para Uruguay. Registra automáticamente los gastos fijos y las cuotas, y compara cada mes con los anteriores. [Abrir Billions Tracker](https://billions-tracker.vercel.app) · [Código](https://github.com/CastigliaVald0/bills-tracker)
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Ubuntu Server](https://img.shields.io/badge/Ubuntu%20Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/next-js-dark.svg"><img src="assets/tags/next-js-light.svg" alt="Next.js" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/typescript-dark.svg"><img src="assets/tags/typescript-light.svg" alt="TypeScript" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/prisma-dark.svg"><img src="assets/tags/prisma-light.svg" alt="Prisma" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/postgresql-dark.svg"><img src="assets/tags/postgresql-light.svg" alt="PostgreSQL" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/apexcharts-dark.svg"><img src="assets/tags/apexcharts-light.svg" alt="ApexCharts" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/vercel-dark.svg"><img src="assets/tags/vercel-light.svg" alt="Vercel" height="27"></picture>
 
----
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/largos-dark.svg"><img src="assets/largos-light.svg" alt="LargOS" width="100%"></picture>
 
-# 📚 Education & Certifications:
+LargOS arma una versión más liviana y ordenada de Windows 11 Pro: saca publicidad, telemetría y apps de sobra, y suma programas propios. En reposo usa 40 % menos memoria RAM (de 3,8 a 2,3 GB, medido en la misma máquina virtual).
 
-<div align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/csharp-dark.svg"><img src="assets/tags/csharp-light.svg" alt="C#" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/powershell-dark.svg"><img src="assets/tags/powershell-light.svg" alt="PowerShell" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/python-dark.svg"><img src="assets/tags/python-light.svg" alt="Python" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/windows-11-dark.svg"><img src="assets/tags/windows-11-light.svg" alt="Windows 11" height="27"></picture>
 
-🎓 **Licenciatura en Informática** – Universidad de la Empresa (UDE), Uruguay  
-🧠 **Cybersecurity Analyst/Fundamentals** – self-learning & online training, Cursera<br/>
+### <a href="https://segreto-della-nonna.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/segreto-dark.svg"><img src="assets/segreto-light.svg" alt="Il Segreto della Nonna" width="100%"></picture></a>
 
-</div>
+Recetario familiar que digitaliza los cuadernos de la nonna: una foto de la página se transcribe con IA y se revisa antes de guardarla. [Abrir Il Segreto della Nonna](https://segreto-della-nonna.vercel.app)
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/next-js-dark.svg"><img src="assets/tags/next-js-light.svg" alt="Next.js" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/typescript-dark.svg"><img src="assets/tags/typescript-light.svg" alt="TypeScript" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/neon-postgres-dark.svg"><img src="assets/tags/neon-postgres-light.svg" alt="Neon Postgres" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/drizzle-dark.svg"><img src="assets/tags/drizzle-light.svg" alt="Drizzle" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/better-auth-dark.svg"><img src="assets/tags/better-auth-light.svg" alt="Better Auth" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/gemini-dark.svg"><img src="assets/tags/gemini-light.svg" alt="Gemini" height="27"></picture>
 
-# 📊 GitHub Stats:
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/servidor-dark.svg"><img src="assets/servidor-light.svg" alt="Servidor Linux casero" width="100%"></picture>
 
-![](https://github-readme-stats.vercel.app/api?username=CastigliaVald0&theme=onedark&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=CastigliaVald0&theme=onedark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=CastigliaVald0&theme=onedark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+Servidor Linux casero: una notebook reutilizada, encendida 24/7 y administrada por SSH. Aloja mis apps y una base de datos compartida.
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/linux-dark.svg"><img src="assets/tags/linux-light.svg" alt="Linux" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/ssh-dark.svg"><img src="assets/tags/ssh-light.svg" alt="SSH" height="27"></picture>
 
-### 🔝 Last Repositories
-![](https://github-contributor-stats.vercel.app/api?username=CastigliaVald0&limit=5&theme=onedark&combine_all_yearly_contributions=true)
+### <a href="https://github.com/CastigliaVald0/games-progress-local"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games-dark.svg"><img src="assets/games-light.svg" alt="Game Progress Tracker" width="100%"></picture></a>
 
----
+Seguimiento del progreso de los juegos de la PC. Detecta los guardados nuevos y funciona entero en el navegador, sin cuentas ni backend. [Código de Game Progress Tracker](https://github.com/CastigliaVald0/games-progress-local)
 
-# 🔗 Connect with Me:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/html-dark.svg"><img src="assets/tags/html-light.svg" alt="HTML" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/css-dark.svg"><img src="assets/tags/css-light.svg" alt="CSS" height="27"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/javascript-dark.svg"><img src="assets/tags/javascript-light.svg" alt="JavaScript" height="27"></picture>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:valdocastiglia70@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CastigliaVald0)
+## Con qué trabajo
 
----
+<picture><source media="(max-width: 600px)" srcset="assets/stack-mobile.svg"><img src="assets/stack.svg" alt="Programación: C, C++, C#, Java, Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, PowerShell. Bases de datos: SQL, MySQL, MariaDB, PostgreSQL, JDBC, Prisma, Drizzle, modelado relacional, transacciones ACID. Sistemas: Linux (Debian, Ubuntu), Windows, SSH, usuarios y permisos, virtualización, servidor propio. Seguridad y redes: TCP/IP, hardening de Linux, gestión de riesgos, análisis de amenazas, SIEM. Ingeniería de software: requisitos (SyRS), arquitectura, métricas y calidad, CMM, ISO/IEC 15504. Herramientas: Git, GitHub, Vercel, Claude." width="100%"></picture>
 
-[![](https://visitcount.itsvg.in/api?id=CastigliaVald0&icon=2&color=7)](https://visitcount.itsvg.in)
+## Formación
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/ude-dark.svg"><img src="assets/tags/ude-light.svg" alt="" height="20"></picture> **Licenciatura en Informática**, Universidad de la Empresa (UDE), 2024 – actualidad  
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/google-dark.svg"><img src="assets/tags/google-light.svg" alt="" height="20"></picture> **Google Cybersecurity Professional Certificate**, Google / Coursera, 2024  
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/idiomas-dark.svg"><img src="assets/tags/idiomas-light.svg" alt="" height="20"></picture> **Idiomas:** español nativo, inglés intermedio (lectura técnica)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Actividad
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="90 contribuciones en el último año. Lenguajes en repositorios públicos: TypeScript 72 %, CSS 12 %, Java 7 %, JavaScript 4 %, MDX 4 %." width="100%"></picture>
