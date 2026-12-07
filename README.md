@@ -55,4 +55,4 @@ Seguimiento del progreso de los juegos de la PC. Detecta los guardados nuevos y 
 
 ## Actividad
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="93 contribuciones en el último año. Lenguajes en repositorios públicos: TypeScript 71 %, CSS 12 %, Java 7 %, JavaScript 5 %, MDX 4 %." width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/activity-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="94 contribuciones en el último año. Lenguajes en repositorios públicos: TypeScript 71 %, CSS 11 %, Java 7 %, JavaScript 5 %, MDX 4 %." width="100%"></picture>
